@@ -69,3 +69,4 @@ A curated list of awesome documentation-based libraries that help build small an
 - [Vocs](https://vocs.dev/) - Vocs is a lightweight documentation framework for agents and humans that stays simple at the source and rich in the browser.
 - [Docsmith](https://docsmith.geodask.com/docs/components/steps) - Build interactive documentation websites with Svelte 5 and SvelteKit.
 - [Comark](https://comark.dev) - Comark is an open-source Markdown parser and renderer with components, attributes, and plugins. It renders to React, Vue, Svelte, Angular, HTML, and the terminal, and streams AI output.
+- [PzzaDocs](https://docs.pzza.works/) - PzzaDocs is an MDX documentation framework for Next.js App Router and React Server Components, with client-side search, Mermaid diagrams, KaTeX math, localization and llms.txt output.
